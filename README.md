@@ -10,7 +10,7 @@ Este proyecto es un Pokédex desarrollado en Angular que muestra los Pokémon po
 
 ## Instalación
 
-1. Clona este repositorio: `git clone https://github.com/allenpython20/pokedex.git`
+1. Clona este repositorio: `git clone  https://github.com/allenjsarmiento/pokedex.git`
 2. Navega a la carpeta del proyecto: `cd pokedex`
 3. Instala las dependencias: `npm install`
 
